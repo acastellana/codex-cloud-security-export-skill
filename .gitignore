@@ -1,0 +1,9 @@
+# Local/exported data must not be committed
+codex-security-export/
+raw_full/
+raw_by_finding/
+findings/
+*.log
+.env
+.env.*
+!.env.example
